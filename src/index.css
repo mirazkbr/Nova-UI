@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  .bg-grid-zinc-100\/50 {
+    background-image: radial-gradient(circle at 1px 1px, var(--color-zinc-200) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+}
+
+.dark .bg-grid-white\/5 {
+  background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.05) 1px, transparent 0);
+  background-size: 24px 24px;
+}
